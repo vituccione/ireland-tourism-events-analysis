@@ -1,0 +1,24 @@
+# ---- Notebook / model artifacts ----
+.ipynb_checkpoints/
+*.ckpt
+
+# ---- Generated outputs ----
+report/appendix/
+report/images/
+*.png
+*.jpg
+*.jpeg
+!report/**/*.pdf
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
