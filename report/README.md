@@ -1,8 +1,8 @@
 # Report
 
-The written academic report for this project will be placed here as a PDF:
+The written academic report for this project:
 
-> 📄 `tourism-events-analysis-report.pdf` *(to be added)*
+> 📄 **[`tourism-events-analysis-report.pdf`](tourism-events-analysis-report.pdf)** (87 pages)
 
 The report documents the introduction and research questions, materials & methods, the full
 exploratory data analysis, the modeling approach and comparison, and the inferential-statistics
